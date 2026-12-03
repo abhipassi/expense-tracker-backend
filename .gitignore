@@ -1,0 +1,7 @@
+gitnode_modules
+.env
+.env.local
+dist
+coverage
+*.log
+.DS_Store
